@@ -36,7 +36,7 @@ toewijzing en de status per apparaat van elke policy die hieronder genoemd wordt
 
 ## Samenvatting
 
-### Policies per fase — 219 Intune-policies
+### Policies per fase — 220 Intune-policies
 
 Alleen fase 1 is op alle apparaten of gebruikers toegewezen en telt als afgedwongen. De rest is
 bewust nog niet uitgerold; waarom staat per policy in [Organisatiekeuzes en restrisico's](#organisatiekeuzes-en-restrisicos).
@@ -46,9 +46,9 @@ bewust nog niet uitgerold; waarom staat per policy in [Organisatiekeuzes en rest
 | 1 — Nu | 87 | 19 | 1 | 1 | **108** |
 | 2 — Pilot | 31 | 9 | – | 2 | **42** |
 | 3 — Wacht op voorwaarde | 6 | 3 | 8 | 10 | **27** |
-| 4 — Eigen groep | 16 | 4 | 4 | 1 | **25** |
+| 4 — Eigen groep | 17 | 4 | 4 | 1 | **26** |
 | 5 — Niet uitrollen | 14 | 2 | 1 | – | **17** |
-| **Totaal** | **154** | **37** | **14** | **14** | **219** |
+| **Totaal** | **155** | **37** | **14** | **14** | **220** |
 
 Toegewezen volgens `_assignments.json`: 108 (hoort gelijk te zijn aan fase 1: 108).
 
@@ -78,7 +78,7 @@ Aantal policies dat het punt technisch invult. Geen enkel punt is met techniek a
 | [(f)](#art-212f-beoordeling-van-de-doeltreffendheid) beoordeling van de doeltreffendheid | 13 | n.v.t. | 2 |
 | [(g)](#art-212g-basispraktijken-cyberhygiene-en-training) basispraktijken cyberhygiene en training | 1 | n.v.t. | 2 |
 | [(h)](#art-212h-cryptografie-en-versleuteling) cryptografie en versleuteling | 9 | n.v.t. | 7 |
-| [(i)](#art-212i-personeelsbeveiliging-toegangsbeleid-en-beheer-van-bedrijfsmiddelen) personeelsbeveiliging, toegangsbeleid en beheer van bedrijfsmiddelen | 23 | n.v.t. | 44 |
+| [(i)](#art-212i-personeelsbeveiliging-toegangsbeleid-en-beheer-van-bedrijfsmiddelen) personeelsbeveiliging, toegangsbeleid en beheer van bedrijfsmiddelen | 23 | n.v.t. | 45 |
 | [(j)](#art-212j-multifactorauthenticatie-en-beveiligde-communicatie) multifactorauthenticatie en beveiligde communicatie | 5 | n.v.t. | 8 |
 
 ### CIS Controls v8.1 en NIST CSF 2.0
@@ -111,7 +111,7 @@ control met endpoint- of identitybeleid in te vullen is; **Status** zegt wat dez
 | **A.5.6** Contact met speciale belangengroepen | organisatorisch | ▢ Organisatorisch | – | – | Deelname aan ISAC's, sectorale overleggen en leveranciersadviezen organiseren. |
 | **A.5.7** Informatie en analyses over dreigingen | deels | ○ Geen technische maatregel in de baseline | – | – | Dreigingsinformatie (Defender, Entra ID Protection, NCSC) laten beoordelen en vertalen naar aanpassingen van de baseline. |
 | **A.5.8** Informatiebeveiliging in projectmanagement | organisatorisch | ▢ Organisatorisch | – | – | Beveiligingseisen opnemen in projecten, bijvoorbeeld bij de uitrol van nieuwe apparaten of platformen. |
-| [**A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen](#a59-inventarisatie-van-informatie-en-andere-gerelateerde-bedrijfsmiddelen) | deels | ◐ Alleen pilot, wacht of eigen groep | – | 3 | Intune levert de apparaatinventaris; eigenaarschap, informatie-inventaris en periodieke controle op volledigheid zijn organisatorisch. |
+| [**A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen](#a59-inventarisatie-van-informatie-en-andere-gerelateerde-bedrijfsmiddelen) | deels | ◐ Alleen pilot, wacht of eigen groep | – | 4 | Intune levert de apparaatinventaris; eigenaarschap, informatie-inventaris en periodieke controle op volledigheid zijn organisatorisch. |
 | [**A.5.10** Aanvaardbaar gebruik van informatie en andere gerelateerde bedrijfsmiddelen](#a510-aanvaardbaar-gebruik-van-informatie-en-andere-gerelateerde-bedrijfsmiddelen) | deels | ● Afgedekt (fase 1) | 3 | 11 | Gebruiksregels (incl. AI en privégebruik) vaststellen en communiceren; techniek dwingt alleen een deel af. |
 | **A.5.11** Retourneren van bedrijfsmiddelen | deels | ○ Geen technische maatregel in de baseline | – | – | Uitdienstproces: inleveren van apparaten, retire/wipe in Intune, account blokkeren. |
 | **A.5.12** Classificeren van informatie | organisatorisch | ▢ Organisatorisch | – | – | Classificatieschema vaststellen; technische labels (Purview) vallen buiten deze baseline. |
@@ -221,6 +221,7 @@ Alle policies per control, met hun fase. Fase 5 is een alternatief dat niet uitr
 - [`WIN - D - Enrollment Hardening`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Enrollment_Hardening.md) (fase 2)
 - [`MAC - D - Enrollment Profile Administrator User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Administrator_User_Affinity.md) (fase 4)
 - [`MAC - D - Enrollment Profile Standard User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Standard_User_Affinity.md) (fase 4)
+- [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.md) (fase 4)
 
 #### A.5.10 Aanvaardbaar gebruik van informatie en andere gerelateerde bedrijfsmiddelen
 
@@ -1187,7 +1188,7 @@ van het technische deel, geen vervanging van die afweging.
 - [`WIN - U - Microsoft Edge Profiles and Sync`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Edge_Profiles_and_Sync.md) (fase 1)
 - [`WIN - U - Windows User Experience`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Windows_User_Experience.md) (fase 1)
 
-**Voorbereid — pilot, wacht of eigen groep (44)**
+**Voorbereid — pilot, wacht of eigen groep (45)**
 
 - [`AND - U - Corporate Data Protection`](../IntuneTemplate/AND/SettingsCatalog/Baseline_AND_U_Corporate_Data_Protection.md) (fase 2)
 - [`MAC - D - Login Window`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Login_Window.md) (fase 2)
@@ -1228,6 +1229,7 @@ van het technische deel, geen vervanging van die afweging.
 - [`MAC - D - Enrollment Profile Standard User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Standard_User_Affinity.md) (fase 4)
 - [`WIN - D - Cloud PC External Access`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Cloud_PC_External_Access.md) (fase 4)
 - [`WIN - D - Cloud PC Session Security`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Cloud_PC_Session_Security.md) (fase 4)
+- [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.md) (fase 4)
 - [`WIN - D - Shared Devices Office Web File Associations`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Office_Web_File_Associations.md) (fase 4)
 - [`WIN - D - Shared Devices Start and Taskbar`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Start_and_Taskbar.md) (fase 4)
 - [`WIN - D - Shared PC`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_PC.md) (fase 4)
@@ -1528,7 +1530,7 @@ is per definitie organisatorisch: geen policy vult het in, deze baseline is hoog
 
 | Subcategorie | Omschrijving | Status | Policies |
 |---|---|---|---|
-| **ID.AM-01** | Inventories of hardware managed by the organization are maintained | ◐ Alleen pilot, wacht of eigen groep | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity` |
+| **ID.AM-01** | Inventories of hardware managed by the organization are maintained | ◐ Alleen pilot, wacht of eigen groep | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity`, `WIN - D - Shared Device Name` |
 | **ID.AM-02** | Inventories of software, services, and systems managed by the organization are maintained | ○ Geen technische maatregel in de baseline | — |
 | **ID.AM-08** | Systems, hardware, software, services, and data are managed throughout their life cycles | ○ Geen technische maatregel in de baseline | — |
 | **ID.RA-01** | Vulnerabilities in assets are identified, validated, and recorded | ◐ Alleen pilot, wacht of eigen groep | `MAC - D - Software Updates`, `IOS - D - Software Updates` |
@@ -1623,7 +1625,7 @@ varianten tegelijk toewijzen levert in Intune een Conflict op, waarna géén van
 | [`WIN - U - Microsoft Outlook Cached Mode Default`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Outlook_Cached_Mode_Default.md) | Alternatief van de Managed-variant, voor een organisatie die gedeelde mailboxen wél gecachet wil hebben. Wijs er één toe, nooit twee — ze zetten dezelfde instelling en leveren samen een Conflict op. | A.8.9 |
 | [`WIN - U - Microsoft Outlook Cached Mode Off`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Outlook_Cached_Mode_Off.md) | Alternatief van de Managed-variant, voor gedeelde apparaten zonder bewaard profiel. Wijs er één toe, nooit twee — ze zetten dezelfde instelling met een andere waarde en leveren samen een Conflict op, waarna géén van beide wordt toegepast. | A.8.1, A.8.9 |
 
-### B. Eigen groep — fase 4 (25)
+### B. Eigen groep — fase 4 (26)
 
 Hoort op een specifieke groep. Besluit: bestaat die groep, wie zit erin, en wie beheert het lidmaatschap.
 
@@ -1644,6 +1646,7 @@ Hoort op een specifieke groep. Besluit: bestaat die groep, wie zit erin, en wie 
 | [`WIN - D - Defender Update Ring 1 Pilot`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Defender_Update_Ring_1_Pilot.md) | **SG-D-UEM-WIN-Update-Ring1** — Pilotgroep voor Defender-updates. | A.8.7, A.8.8, A.8.32 |
 | [`WIN - D - Defender Update Ring 2 UAT`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Defender_Update_Ring_2_UAT.md) | **SG-D-UEM-WIN-Update-Ring2** — UAT-groep voor Defender-updates. | A.8.7, A.8.8, A.8.32 |
 | [`WIN - D - Security Key Sign-in`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Security_Key_Sign_in.md) | **SG-D-UEM-WIN-Shared** — Gedeelde apparaten, samen met de policy die Windows Hello for Business uitzet. Op een eigen laptop niet nodig. | A.5.17, A.8.5 |
+| [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.md) | **SG-D-UEM-WIN-Shared** — Gedeelde apparaten. | A.5.9 |
 | [`WIN - D - Shared Devices Office Web File Associations`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Office_Web_File_Associations.md) | **SG-D-UEM-WIN-Shared** — Gedeelde apparaten zonder Office, samen met de app Office op het web. | A.8.9, A.8.19 |
 | [`WIN - D - Shared Devices OneDrive`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_OneDrive.md) | **SG-D-UEM-WIN-Shared** — Gedeelde apparaten, samen met de Shared PC-policies. | A.8.12, A.8.13 |
 | [`WIN - D - Shared Devices Passwordless`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Passwordless.md) | **SG-D-UEM-WIN-Shared** — Gedeelde apparaten, samen met de policy die Windows Hello for Business uitzet. | A.5.17, A.8.5 |
@@ -1748,7 +1751,7 @@ Accepteer het risico expliciet, vul het in buiten deze baseline, of breng de voo
 |---|---|---|
 | **A.5.3** Functiescheiding | deels | — |
 | **A.5.7** Informatie en analyses over dreigingen | deels | — |
-| **A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen | deels | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity` |
+| **A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen | deels | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity`, `WIN - D - Shared Device Name` |
 | **A.5.11** Retourneren van bedrijfsmiddelen | deels | — |
 | **A.5.18** Toegangsrechten | deels | — |
 | **A.5.23** Informatiebeveiliging voor het gebruik van clouddiensten | deels | — |
@@ -1882,7 +1885,7 @@ uitkomst. Kolom *NIS2* noemt de punten die de policies bij deze control raken.
 | **A.5.6** Contact met speciale belangengroepen | ja | basisbeveiliging; bevestigen met de risicoanalyse | Organisatorisch: Deelname aan ISAC's, sectorale overleggen en leveranciersadviezen organiseren. | — |
 | **A.5.7** Informatie en analyses over dreigingen | ja | basisbeveiliging; bevestigen met de risicoanalyse | Organisatorisch: Dreigingsinformatie (Defender, Entra ID Protection, NCSC) laten beoordelen en vertalen naar aanpassingen van de baseline. | — |
 | **A.5.8** Informatiebeveiliging in projectmanagement | ja | basisbeveiliging; bevestigen met de risicoanalyse | Organisatorisch: Beveiligingseisen opnemen in projecten, bijvoorbeeld bij de uitrol van nieuwe apparaten of platformen. | — |
-| **A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen | ja | basisbeveiliging en invulling van NIS2 art. 21(2); bevestigen met de risicoanalyse | Technisch voorbereid: 3 policies in pilot, wacht of eigen groep. Organisatorisch: Intune levert de apparaatinventaris; eigenaarschap, informatie-inventaris en periodieke controle op volledigheid zijn organisatorisch. | (i) |
+| **A.5.9** Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen | ja | basisbeveiliging en invulling van NIS2 art. 21(2); bevestigen met de risicoanalyse | Technisch voorbereid: 4 policies in pilot, wacht of eigen groep. Organisatorisch: Intune levert de apparaatinventaris; eigenaarschap, informatie-inventaris en periodieke controle op volledigheid zijn organisatorisch. | (i) |
 | **A.5.10** Aanvaardbaar gebruik van informatie en andere gerelateerde bedrijfsmiddelen | ja | basisbeveiliging en invulling van NIS2 art. 21(2); bevestigen met de risicoanalyse | Technisch: 3 policies in fase 1, 6 voorbereid. Organisatorisch: Gebruiksregels (incl. AI en privégebruik) vaststellen en communiceren; techniek dwingt alleen een deel af. | (d) (g) (i) |
 | **A.5.11** Retourneren van bedrijfsmiddelen | ja | basisbeveiliging; bevestigen met de risicoanalyse | Organisatorisch: Uitdienstproces: inleveren van apparaten, retire/wipe in Intune, account blokkeren. | — |
 | **A.5.12** Classificeren van informatie | ja | basisbeveiliging; bevestigen met de risicoanalyse | Organisatorisch: Classificatieschema vaststellen; technische labels (Purview) vallen buiten deze baseline. | — |
@@ -1972,7 +1975,7 @@ uitkomst. Kolom *NIS2* noemt de punten die de policies bij deze control raken.
 
 | | Aantal |
 |---|---:|
-| Intune-policies met controls | 219 van 219 |
+| Intune-policies met controls | 220 van 220 |
 | Labels buiten de vocabulaire | 0 |
 | Labels met een afwijkende schrijfwijze (wel meegeteld) | 0 |
 
