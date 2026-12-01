@@ -4,7 +4,7 @@
 
 # [Baseline] - WIN - D - Shared Device Name
 
-Donne aux appareils Windows partagés un nom reconnaissable : l'abréviation du client, SHR et le numéro de série, par exemple BC-SHR-7HQ2KX3. S'applique après le prochain redémarrage.
+Donne aux appareils Windows partagés un nom reconnaissable : l'abréviation du client, SHR et le numéro de série, par exemple XY-SHR-1A2B3C4. S'applique après le prochain redémarrage.
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ Donne aux appareils Windows partagés un nom reconnaissable : l'abréviation du 
 | Source | Baseline propre — Accounts CSP, Domain/ComputerName = %CustomerShort%-SHR-%SERIAL%. %CustomerShort% est une variable CIPP par client ; Windows remplit %SERIAL%. |
 | Fichier | [`Baseline_WIN_D_Shared_Device_Name.json`](Baseline_WIN_D_Shared_Device_Name.json) |
 
-> À placer sur SG-D-UEM-WIN-Shared. Définissez d'abord la variable CIPP CustomerShort pour le client (3 caractères au maximum, lettres et chiffres uniquement) : sans elle, l'appareil reçoit littéralement %CustomerShort% dans son nom et Windows le refuse. Windows limite le nom à 15 caractères (NetBIOS) en coupant le numéro de série par le début : BC-SHR- laisse 8 caractères du numéro de série, ABC-SHR- 7. Le nouveau nom ne s'applique qu'après un redémarrage ; Intune ne redémarre pas l'appareil lui-même. Pas pour les appareils joints en hybride (l'Accounts CSP ne les prend pas en charge). Choisir un autre nom plus tard renomme à nouveau chaque appareil partagé au prochain redémarrage.
+> À placer sur SG-D-UEM-WIN-Shared. Définissez d'abord la variable CIPP CustomerShort pour le client (3 caractères au maximum, lettres et chiffres uniquement) : sans elle, l'appareil reçoit littéralement %CustomerShort% dans son nom et Windows le refuse. Windows limite le nom à 15 caractères (NetBIOS) en coupant le numéro de série par le début : XY-SHR- laisse 8 caractères du numéro de série, XYZ-SHR- 7. Le nouveau nom ne s'applique qu'après un redémarrage ; Intune ne redémarre pas l'appareil lui-même. Pas pour les appareils joints en hybride (l'Accounts CSP ne les prend pas en charge). Choisir un autre nom plus tard renomme à nouveau chaque appareil partagé au prochain redémarrage.
 
 ## Normes
 
