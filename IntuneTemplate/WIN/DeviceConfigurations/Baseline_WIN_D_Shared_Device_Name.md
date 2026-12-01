@@ -4,7 +4,7 @@
 
 # [Baseline] - WIN - D - Shared Device Name
 
-Geeft gedeelde Windows-apparaten een herkenbare naam: de klantafkorting, SHR en het serienummer, bijvoorbeeld BC-SHR-7HQ2KX3. Geldt na de volgende herstart.
+Geeft gedeelde Windows-apparaten een herkenbare naam: de klantafkorting, SHR en het serienummer, bijvoorbeeld XY-SHR-1A2B3C4. Geldt na de volgende herstart.
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ Geeft gedeelde Windows-apparaten een herkenbare naam: de klantafkorting, SHR en 
 | Bron | Eigen baseline — Accounts CSP, Domain/ComputerName = %CustomerShort%-SHR-%SERIAL%. %CustomerShort% is een CIPP-variabele per klant; %SERIAL% vult Windows in. |
 | Bestand | [`Baseline_WIN_D_Shared_Device_Name.json`](Baseline_WIN_D_Shared_Device_Name.json) |
 
-> Hoort op SG-D-UEM-WIN-Shared. Zet eerst de CIPP-variabele CustomerShort voor de klant (maximaal 3 letters, alleen letters en cijfers): zonder variabele krijgt het apparaat letterlijk %CustomerShort% in de naam en weigert Windows hem. Windows houdt de naam op 15 tekens (NetBIOS) door het serienummer aan de voorkant in te korten: BC-SHR- laat 8 tekens van het serienummer over, ABC-SHR- 7. De nieuwe naam geldt pas na een herstart; Intune herstart niet zelf. Niet voor hybrid joined apparaten (de Accounts CSP ondersteunt dat niet). Een andere naam later kiezen hernoemt elk gedeeld apparaat opnieuw bij de volgende herstart.
+> Hoort op SG-D-UEM-WIN-Shared. Zet eerst de CIPP-variabele CustomerShort voor de klant (maximaal 3 letters, alleen letters en cijfers): zonder variabele krijgt het apparaat letterlijk %CustomerShort% in de naam en weigert Windows hem. Windows houdt de naam op 15 tekens (NetBIOS) door het serienummer aan de voorkant in te korten: XY-SHR- laat 8 tekens van het serienummer over, XYZ-SHR- 7. De nieuwe naam geldt pas na een herstart; Intune herstart niet zelf. Niet voor hybrid joined apparaten (de Accounts CSP ondersteunt dat niet). Een andere naam later kiezen hernoemt elk gedeeld apparaat opnieuw bij de volgende herstart.
 
 ## Normen
 
