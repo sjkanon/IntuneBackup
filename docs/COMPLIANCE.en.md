@@ -36,7 +36,7 @@ assignment and the per-device status of every policy named below.
 
 ## Summary
 
-### Policies per phase — 219 Intune policies
+### Policies per phase — 220 Intune policies
 
 Only phase 1 is assigned to all devices or users and counts as enforced. The rest is
 deliberately not deployed yet; the reason per policy is in [Organisational decisions and residual risks](#organisational-decisions-and-residual-risks).
@@ -46,9 +46,9 @@ deliberately not deployed yet; the reason per policy is in [Organisational decis
 | 1 — Now | 87 | 19 | 1 | 1 | **108** |
 | 2 — Pilot | 31 | 9 | – | 2 | **42** |
 | 3 — Awaiting prerequisite | 6 | 3 | 8 | 10 | **27** |
-| 4 — Dedicated group | 16 | 4 | 4 | 1 | **25** |
+| 4 — Dedicated group | 17 | 4 | 4 | 1 | **26** |
 | 5 — Do not deploy | 14 | 2 | 1 | – | **17** |
-| **Total** | **154** | **37** | **14** | **14** | **219** |
+| **Total** | **155** | **37** | **14** | **14** | **220** |
 
 Assigned according to `_assignments.json`: 108 (should equal phase 1: 108).
 
@@ -78,7 +78,7 @@ Number of policies that implement the point technically. No point is done with t
 | [(f)](#art-212f-assessing-the-effectiveness) assessing the effectiveness | 13 | n/a | 2 |
 | [(g)](#art-212g-basic-cyber-hygiene-practices-and-cybersecurity-training) basic cyber hygiene practices and cybersecurity training | 1 | n/a | 2 |
 | [(h)](#art-212h-cryptography-and-encryption) cryptography and encryption | 9 | n/a | 7 |
-| [(i)](#art-212i-human-resources-security-access-control-policies-and-asset-management) human resources security, access control policies and asset management | 23 | n/a | 44 |
+| [(i)](#art-212i-human-resources-security-access-control-policies-and-asset-management) human resources security, access control policies and asset management | 23 | n/a | 45 |
 | [(j)](#art-212j-multi-factor-authentication-and-secured-communications) multi-factor authentication and secured communications | 5 | n/a | 8 |
 
 ### CIS Controls v8.1 and NIST CSF 2.0
@@ -111,7 +111,7 @@ control can be implemented with endpoint or identity policy; **Status** states w
 | **A.5.6** Contact with special interest groups | organisational | ▢ Organisational | – | – | Organise participation in ISACs, sector consultations and supplier advisories. |
 | **A.5.7** Threat intelligence | partial | ○ No technical measure in the baseline | – | – | Have threat intelligence (Defender, Entra ID Protection, NCSC) assessed and translated into adjustments to the baseline. |
 | **A.5.8** Information security in project management | organisational | ▢ Organisational | – | – | Include security requirements in projects, for example when rolling out new devices or platforms. |
-| [**A.5.9** Inventory of information and other associated assets](#a59-inventory-of-information-and-other-associated-assets) | partial | ◐ Pilot, waiting or dedicated group only | – | 3 | Intune provides the device inventory; ownership, the information inventory and periodic checks for completeness are organisational. |
+| [**A.5.9** Inventory of information and other associated assets](#a59-inventory-of-information-and-other-associated-assets) | partial | ◐ Pilot, waiting or dedicated group only | – | 4 | Intune provides the device inventory; ownership, the information inventory and periodic checks for completeness are organisational. |
 | [**A.5.10** Acceptable use of information and other associated assets](#a510-acceptable-use-of-information-and-other-associated-assets) | partial | ● Covered (phase 1) | 3 | 11 | Define and communicate rules of use (including AI and private use); technology enforces only part of them. |
 | **A.5.11** Return of assets | partial | ○ No technical measure in the baseline | – | – | Offboarding process: returning devices, retire/wipe in Intune, blocking the account. |
 | **A.5.12** Classification of information | organisational | ▢ Organisational | – | – | Define a classification scheme; technical labels (Purview) are outside the scope of this baseline. |
@@ -221,6 +221,7 @@ All policies per control, with their phase. Phase 5 is an alternative that is no
 - [`WIN - D - Enrollment Hardening`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Enrollment_Hardening.en.md) (phase 2)
 - [`MAC - D - Enrollment Profile Administrator User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Administrator_User_Affinity.en.md) (phase 4)
 - [`MAC - D - Enrollment Profile Standard User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Standard_User_Affinity.en.md) (phase 4)
+- [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.en.md) (phase 4)
 
 #### A.5.10 Acceptable use of information and other associated assets
 
@@ -1187,7 +1188,7 @@ of the technical part, not a replacement for that assessment.
 - [`WIN - U - Microsoft Edge Profiles and Sync`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Edge_Profiles_and_Sync.en.md) (phase 1)
 - [`WIN - U - Windows User Experience`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Windows_User_Experience.en.md) (phase 1)
 
-**Prepared — pilot, waiting or dedicated group (44)**
+**Prepared — pilot, waiting or dedicated group (45)**
 
 - [`AND - U - Corporate Data Protection`](../IntuneTemplate/AND/SettingsCatalog/Baseline_AND_U_Corporate_Data_Protection.en.md) (phase 2)
 - [`MAC - D - Login Window`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Login_Window.en.md) (phase 2)
@@ -1228,6 +1229,7 @@ of the technical part, not a replacement for that assessment.
 - [`MAC - D - Enrollment Profile Standard User Affinity`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_Enrollment_Profile_Standard_User_Affinity.en.md) (phase 4)
 - [`WIN - D - Cloud PC External Access`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Cloud_PC_External_Access.en.md) (phase 4)
 - [`WIN - D - Cloud PC Session Security`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Cloud_PC_Session_Security.en.md) (phase 4)
+- [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.en.md) (phase 4)
 - [`WIN - D - Shared Devices Office Web File Associations`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Office_Web_File_Associations.en.md) (phase 4)
 - [`WIN - D - Shared Devices Start and Taskbar`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Start_and_Taskbar.en.md) (phase 4)
 - [`WIN - D - Shared PC`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_PC.en.md) (phase 4)
@@ -1528,7 +1530,7 @@ is organisational by definition: no policy implements it, this baseline is at mo
 
 | Subcategory | Description | Status | Policies |
 |---|---|---|---|
-| **ID.AM-01** | Inventories of hardware managed by the organization are maintained | ◐ Pilot, waiting or dedicated group only | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity` |
+| **ID.AM-01** | Inventories of hardware managed by the organization are maintained | ◐ Pilot, waiting or dedicated group only | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity`, `WIN - D - Shared Device Name` |
 | **ID.AM-02** | Inventories of software, services, and systems managed by the organization are maintained | ○ No technical measure in the baseline | — |
 | **ID.AM-08** | Systems, hardware, software, services, and data are managed throughout their life cycles | ○ No technical measure in the baseline | — |
 | **ID.RA-01** | Vulnerabilities in assets are identified, validated, and recorded | ◐ Pilot, waiting or dedicated group only | `MAC - D - Software Updates`, `IOS - D - Software Updates` |
@@ -1623,7 +1625,7 @@ variants at the same time produces a Conflict in Intune, after which neither is 
 | [`WIN - U - Microsoft Outlook Cached Mode Default`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Outlook_Cached_Mode_Default.en.md) | Alternative to the Managed variant, for an organisation that does want shared mailboxes cached. Assign one, never two — they set the same setting and together produce a Conflict. | A.8.9 |
 | [`WIN - U - Microsoft Outlook Cached Mode Off`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_U_Microsoft_Outlook_Cached_Mode_Off.en.md) | Alternative to the Managed variant, for shared devices without a retained profile. Assign one, never two — they set the same setting to a different value and together produce a Conflict, after which neither is applied. | A.8.1, A.8.9 |
 
-### B. Dedicated group — phase 4 (25)
+### B. Dedicated group — phase 4 (26)
 
 Belongs on a specific group. Decision: does that group exist, who is in it, and who manages the membership.
 
@@ -1644,6 +1646,7 @@ Belongs on a specific group. Decision: does that group exist, who is in it, and 
 | [`WIN - D - Defender Update Ring 1 Pilot`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Defender_Update_Ring_1_Pilot.en.md) | **SG-D-UEM-WIN-Update-Ring1** — Pilot group for Defender updates. | A.8.7, A.8.8, A.8.32 |
 | [`WIN - D - Defender Update Ring 2 UAT`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Defender_Update_Ring_2_UAT.en.md) | **SG-D-UEM-WIN-Update-Ring2** — UAT group for Defender updates. | A.8.7, A.8.8, A.8.32 |
 | [`WIN - D - Security Key Sign-in`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Security_Key_Sign_in.en.md) | **SG-D-UEM-WIN-Shared** — Shared devices, together with the policy that turns Windows Hello for Business off. Not needed on a laptop of one's own. | A.5.17, A.8.5 |
+| [`WIN - D - Shared Device Name`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_Device_Name.en.md) | **SG-D-UEM-WIN-Shared** — Shared devices. | A.5.9 |
 | [`WIN - D - Shared Devices Office Web File Associations`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Office_Web_File_Associations.en.md) | **SG-D-UEM-WIN-Shared** — Shared devices without Office, together with the app Office op het web. | A.8.9, A.8.19 |
 | [`WIN - D - Shared Devices OneDrive`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_OneDrive.en.md) | **SG-D-UEM-WIN-Shared** — Shared devices, together with the Shared PC policies. | A.8.12, A.8.13 |
 | [`WIN - D - Shared Devices Passwordless`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_Passwordless.en.md) | **SG-D-UEM-WIN-Shared** — Shared devices, together with the policy that turns Windows Hello for Business off. | A.5.17, A.8.5 |
@@ -1748,7 +1751,7 @@ Accept the risk explicitly, implement it outside this baseline, or move the prep
 |---|---|---|
 | **A.5.3** Segregation of duties | partial | — |
 | **A.5.7** Threat intelligence | partial | — |
-| **A.5.9** Inventory of information and other associated assets | partial | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity` |
+| **A.5.9** Inventory of information and other associated assets | partial | `WIN - D - Enrollment Hardening`, `MAC - D - Enrollment Profile Administrator User Affinity`, `MAC - D - Enrollment Profile Standard User Affinity`, `WIN - D - Shared Device Name` |
 | **A.5.11** Return of assets | partial | — |
 | **A.5.18** Access rights | partial | — |
 | **A.5.23** Information security for use of cloud services | partial | — |
@@ -1882,7 +1885,7 @@ outcome. The *NIS2* column lists the points that the policies for this control t
 | **A.5.6** Contact with special interest groups | yes | baseline security; confirm with the risk analysis | Organisational: Organise participation in ISACs, sector consultations and supplier advisories. | — |
 | **A.5.7** Threat intelligence | yes | baseline security; confirm with the risk analysis | Organisational: Have threat intelligence (Defender, Entra ID Protection, NCSC) assessed and translated into adjustments to the baseline. | — |
 | **A.5.8** Information security in project management | yes | baseline security; confirm with the risk analysis | Organisational: Include security requirements in projects, for example when rolling out new devices or platforms. | — |
-| **A.5.9** Inventory of information and other associated assets | yes | baseline security and implementation of NIS2 art. 21(2); confirm with the risk analysis | Technically prepared: 3 policies in pilot, waiting or dedicated group. Organisational: Intune provides the device inventory; ownership, the information inventory and periodic checks for completeness are organisational. | (i) |
+| **A.5.9** Inventory of information and other associated assets | yes | baseline security and implementation of NIS2 art. 21(2); confirm with the risk analysis | Technically prepared: 4 policies in pilot, waiting or dedicated group. Organisational: Intune provides the device inventory; ownership, the information inventory and periodic checks for completeness are organisational. | (i) |
 | **A.5.10** Acceptable use of information and other associated assets | yes | baseline security and implementation of NIS2 art. 21(2); confirm with the risk analysis | Technical: 3 policies in phase 1, 6 prepared. Organisational: Define and communicate rules of use (including AI and private use); technology enforces only part of them. | (d) (g) (i) |
 | **A.5.11** Return of assets | yes | baseline security; confirm with the risk analysis | Organisational: Offboarding process: returning devices, retire/wipe in Intune, blocking the account. | — |
 | **A.5.12** Classification of information | yes | baseline security; confirm with the risk analysis | Organisational: Define a classification scheme; technical labels (Purview) are outside the scope of this baseline. | — |
@@ -1972,7 +1975,7 @@ outcome. The *NIS2* column lists the points that the policies for this control t
 
 | | Count |
 |---|---:|
-| Intune policies with controls | 219 of 219 |
+| Intune policies with controls | 220 of 220 |
 | Labels outside the vocabulary | 0 |
 | Labels with a deviating spelling (still counted) | 0 |
 
