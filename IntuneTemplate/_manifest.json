@@ -1402,9 +1402,15 @@
           "settingDefinitionId": "com.apple.systempolicy.control_enablexprotectmalwareupload",
           "value": "com.apple.systempolicy.control_enablexprotectmalwareupload_true",
           "reason": "OpenIntuneBaseline macOS v1.0 zet deze instelling op false: Gatekeeper mag de gebruiker dan niet vragen een geblokkeerd malwarebestand naar Apple te sturen. OIB v2.0 beta en microsoft/intune-my-macs (pol-sec-003) zetten true. Het is een vraag aan de gebruiker, geen automatische upload, en alleen bij een bestand dat XProtect al als malware heeft geblokkeerd — dezelfde lijn als 'veilige voorbeelden automatisch, de rest na vraag' bij Defender op Windows."
+        },
+        {
+          "parent": "com.apple.security.firewall_com.apple.security.firewall",
+          "settingDefinitionId": "com.apple.security.firewall_allowsigned",
+          "value": "com.apple.security.firewall_allowsigned_true",
+          "reason": "OpenIntuneBaseline macOS v1.0 laat AllowSigned weg. Een beheerde firewall staat ingebouwde Apple-software dan niet automatisch toe inkomende verbindingen te ontvangen, en de gebruiker kan dat in Systeeminstellingen niet aanpassen: AirDrop-ontvangst werkte daardoor niet op beheerde Macs (december 2026). Alleen ingebouwde software (Apple-ondertekend); AllowSignedApp voor gedownloade ondertekende apps blijft bewust weg. Firewall en stealth mode blijven aan."
         }
       ],
-      "note": "Firewall en stealth mode aan (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper aan met App Store en geïdentificeerde ontwikkelaars (2.6.5). 'Alle inkomende verbindingen blokkeren' staat bewust uit — dat breekt AirPlay-ontvangst en schermdeling; de compliance-policy eist het sinds september 2026 ook niet meer. Sinds september 2026 mag Gatekeeper vragen een geblokkeerd malwarebestand naar Apple te sturen (enablexprotectmalwareupload, override). Het blokkeren van de Finder-omzeiling (com.apple.systempolicy.managed DisableOverride) staat niet hier maar in [Baseline] - MAC - D - Restrictions Hardening: het is een andere payload die OIB v1.0 niet levert, en een override kan geen nieuwe payloadgroep toevoegen."
+      "note": "Firewall en stealth mode aan (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper aan met App Store en geïdentificeerde ontwikkelaars (2.6.5). 'Alle inkomende verbindingen blokkeren' staat bewust uit — dat breekt AirPlay-ontvangst en schermdeling; de compliance-policy eist het sinds september 2026 ook niet meer. Ingebouwde Apple-software mag inkomende verbindingen ontvangen (allowsigned, override sinds december 2026): zonder die sleutel blokkeert de beheerde firewall onder meer AirDrop, en kan de gebruiker dat niet zelf toestaan. Sinds september 2026 mag Gatekeeper vragen een geblokkeerd malwarebestand naar Apple te sturen (enablexprotectmalwareupload, override). Het blokkeren van de Finder-omzeiling (com.apple.systempolicy.managed DisableOverride) staat niet hier maar in [Baseline] - MAC - D - Restrictions Hardening: het is een andere payload die OIB v1.0 niet levert, en een override kan geen nieuwe payloadgroep toevoegen."
     },
     {
       "source": "MACOS/IntuneManagement/SettingsCatalog/MacOS - OIB - Microsoft AutoUpdate - D - MAU Configuration - v1.0.json",

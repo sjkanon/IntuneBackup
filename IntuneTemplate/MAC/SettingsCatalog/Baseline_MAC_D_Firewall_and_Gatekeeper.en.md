@@ -15,7 +15,7 @@ Turns on the macOS firewall and lets Gatekeeper allow only software signed by an
 | Source | OpenIntuneBaseline macOS v1.0 — Firewall - D - Gatekeeper |
 | File | [`Baseline_MAC_D_Firewall_and_Gatekeeper.json`](Baseline_MAC_D_Firewall_and_Gatekeeper.json) |
 
-> Firewall and stealth mode on (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper on with App Store and identified developers (2.6.5). 'Block all incoming connections' is deliberately off — that breaks AirPlay receiving and screen sharing; since September 2026 the compliance policy no longer requires it either. Since September 2026 Gatekeeper may offer to send a blocked malware file to Apple (enablexprotectmalwareupload, override). Blocking the Finder bypass (com.apple.systempolicy.managed DisableOverride) is not here but in [Baseline] - MAC - D - Restrictions Hardening: it is a different payload that OIB v1.0 does not provide, and an override cannot add a new payload group.
+> Firewall and stealth mode on (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper on with App Store and identified developers (2.6.5). 'Block all incoming connections' is deliberately off — that breaks AirPlay receiving and screen sharing; since September 2026 the compliance policy no longer requires it either. Built-in Apple software may receive incoming connections (allowsigned, override since December 2026): without that key the managed firewall blocks AirDrop among other things, and the user cannot allow it themselves. Since September 2026 Gatekeeper may offer to send a blocked malware file to Apple (enablexprotectmalwareupload, override). Blocking the Finder bypass (com.apple.systempolicy.managed DisableOverride) is not here but in [Baseline] - MAC - D - Restrictions Hardening: it is a different payload that OIB v1.0 does not provide, and an override cannot add a new payload group.
 
 ## Standards
 
@@ -28,7 +28,7 @@ Turns on the macOS firewall and lets Gatekeeper allow only software signed by an
 
 What this means per standard and what is needed organisationally alongside it: [COMPLIANCE.en.md](../../../docs/COMPLIANCE.en.md).
 
-## Settings — 9
+## Settings — 10
 
 Indented rows are child settings: they only apply when their parent
 setting has the value shown.
@@ -40,6 +40,7 @@ setting has the value shown.
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablefirewall` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablelogging` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablestealthmode` | true |
+| &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_allowsigned` | true |
 | `com.apple.systempolicy.control_com.apple.systempolicy.control` | *(group)* |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_allowidentifieddevelopers` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_enableassessment` | true |

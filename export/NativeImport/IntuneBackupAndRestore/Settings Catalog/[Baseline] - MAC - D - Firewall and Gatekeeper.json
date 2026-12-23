@@ -68,6 +68,17 @@
                                     "value": "com.apple.security.firewall_enablestealthmode_true",
                                     "children": []
                                 }
+                            },
+                            {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                                "settingDefinitionId": "com.apple.security.firewall_allowsigned",
+                                "settingInstanceTemplateReference": null,
+                                "choiceSettingValue": {
+                                    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingValue",
+                                    "settingValueTemplateReference": null,
+                                    "value": "com.apple.security.firewall_allowsigned_true",
+                                    "children": []
+                                }
                             }
                         ]
                     }

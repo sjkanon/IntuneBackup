@@ -15,7 +15,7 @@ Zet de macOS-firewall aan en laat Gatekeeper alleen software toe die door een he
 | Bron | OpenIntuneBaseline macOS v1.0 — Firewall - D - Gatekeeper |
 | Bestand | [`Baseline_MAC_D_Firewall_and_Gatekeeper.json`](Baseline_MAC_D_Firewall_and_Gatekeeper.json) |
 
-> Firewall en stealth mode aan (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper aan met App Store en geïdentificeerde ontwikkelaars (2.6.5). 'Alle inkomende verbindingen blokkeren' staat bewust uit — dat breekt AirPlay-ontvangst en schermdeling; de compliance-policy eist het sinds september 2026 ook niet meer. Sinds september 2026 mag Gatekeeper vragen een geblokkeerd malwarebestand naar Apple te sturen (enablexprotectmalwareupload, override). Het blokkeren van de Finder-omzeiling (com.apple.systempolicy.managed DisableOverride) staat niet hier maar in [Baseline] - MAC - D - Restrictions Hardening: het is een andere payload die OIB v1.0 niet levert, en een override kan geen nieuwe payloadgroep toevoegen.
+> Firewall en stealth mode aan (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper aan met App Store en geïdentificeerde ontwikkelaars (2.6.5). 'Alle inkomende verbindingen blokkeren' staat bewust uit — dat breekt AirPlay-ontvangst en schermdeling; de compliance-policy eist het sinds september 2026 ook niet meer. Ingebouwde Apple-software mag inkomende verbindingen ontvangen (allowsigned, override sinds december 2026): zonder die sleutel blokkeert de beheerde firewall onder meer AirDrop, en kan de gebruiker dat niet zelf toestaan. Sinds september 2026 mag Gatekeeper vragen een geblokkeerd malwarebestand naar Apple te sturen (enablexprotectmalwareupload, override). Het blokkeren van de Finder-omzeiling (com.apple.systempolicy.managed DisableOverride) staat niet hier maar in [Baseline] - MAC - D - Restrictions Hardening: het is een andere payload die OIB v1.0 niet levert, en een override kan geen nieuwe payloadgroep toevoegen.
 
 ## Normen
 
@@ -28,7 +28,7 @@ Zet de macOS-firewall aan en laat Gatekeeper alleen software toe die door een he
 
 Wat dit per norm betekent en wat er organisatorisch naast nodig is: [COMPLIANCE.md](../../../docs/COMPLIANCE.md).
 
-## Instellingen — 9
+## Instellingen — 10
 
 Ingesprongen regels zijn kindinstellingen: die gelden alleen als hun bovenliggende
 instelling op de getoonde waarde staat.
@@ -40,6 +40,7 @@ instelling op de getoonde waarde staat.
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablefirewall` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablelogging` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablestealthmode` | true |
+| &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_allowsigned` | true |
 | `com.apple.systempolicy.control_com.apple.systempolicy.control` | *(groep)* |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_allowidentifieddevelopers` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_enableassessment` | true |

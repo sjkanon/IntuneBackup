@@ -15,7 +15,7 @@ Active le pare-feu macOS et fait en sorte que Gatekeeper n'autorise que les logi
 | Source | OpenIntuneBaseline macOS v1.0 — Firewall - D - Gatekeeper |
 | Fichier | [`Baseline_MAC_D_Firewall_and_Gatekeeper.json`](Baseline_MAC_D_Firewall_and_Gatekeeper.json) |
 
-> Pare-feu et mode furtif activés (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper activé avec App Store et développeurs identifiés (2.6.5). « Bloquer toutes les connexions entrantes » est volontairement désactivé — cela casse la réception AirPlay et le partage d'écran ; depuis septembre 2026, la policy de conformité ne l'exige plus non plus. Depuis septembre 2026, Gatekeeper peut proposer d'envoyer à Apple un fichier malveillant bloqué (enablexprotectmalwareupload, override). Le blocage du contournement via le Finder (com.apple.systempolicy.managed DisableOverride) ne se trouve pas ici mais dans [Baseline] - MAC - D - Restrictions Hardening : c'est un autre payload qu'OIB v1.0 ne fournit pas, et un override ne peut pas ajouter un nouveau groupe de payload.
+> Pare-feu et mode furtif activés (CIS Apple macOS 26 L1 2.2.1, 2.2.2), Gatekeeper activé avec App Store et développeurs identifiés (2.6.5). « Bloquer toutes les connexions entrantes » est volontairement désactivé — cela casse la réception AirPlay et le partage d'écran ; depuis septembre 2026, la policy de conformité ne l'exige plus non plus. Les logiciels Apple intégrés peuvent recevoir des connexions entrantes (allowsigned, override depuis décembre 2026) : sans cette clé, le pare-feu géré bloque notamment AirDrop, et l'utilisateur ne peut pas l'autoriser lui-même. Depuis septembre 2026, Gatekeeper peut proposer d'envoyer à Apple un fichier malveillant bloqué (enablexprotectmalwareupload, override). Le blocage du contournement via le Finder (com.apple.systempolicy.managed DisableOverride) ne se trouve pas ici mais dans [Baseline] - MAC - D - Restrictions Hardening : c'est un autre payload qu'OIB v1.0 ne fournit pas, et un override ne peut pas ajouter un nouveau groupe de payload.
 
 ## Normes
 
@@ -28,7 +28,7 @@ Active le pare-feu macOS et fait en sorte que Gatekeeper n'autorise que les logi
 
 Ce que cela signifie pour chaque norme et ce qui reste nécessaire sur le plan organisationnel : [COMPLIANCE.fr.md](../../../docs/COMPLIANCE.fr.md).
 
-## Paramètres — 9
+## Paramètres — 10
 
 Les lignes en retrait sont des paramètres enfants : ils ne s'appliquent que si le
 paramètre parent a la valeur indiquée.
@@ -40,6 +40,7 @@ paramètre parent a la valeur indiquée.
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablefirewall` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablelogging` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_enablestealthmode` | true |
+| &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.security.firewall_allowsigned` | true |
 | `com.apple.systempolicy.control_com.apple.systempolicy.control` | *(groupe)* |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_allowidentifieddevelopers` | true |
 | &nbsp;&nbsp;&nbsp;&nbsp;`com.apple.systempolicy.control_enableassessment` | true |
