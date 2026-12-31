@@ -3597,6 +3597,33 @@
       }
     },
     {
+      "target": "Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant",
+      "displayName": "[Baseline] - WIN - D - Microsoft OneDrive Partner Tenant",
+      "doelgroep": "alle",
+      "doel": "Zelfde instellingen als [Baseline] - WIN - D - Microsoft OneDrive, maar OneDrive mag ook synchroniseren met één partnertenant, bijvoorbeeld een zusterbedrijf met een eigen Microsoft 365.",
+      "controls": {
+        "iso": [
+          "A.8.12 Voorkomen van datalekken",
+          "A.8.13 Back-up van informatie"
+        ],
+        "nis2": [
+          "art. 21(2)(c) bedrijfscontinuiteit en crisisbeheer"
+        ],
+        "cis": [
+          "CIS Controls v8.1 11.2 Perform Automated Backups"
+        ],
+        "nistcsf": [
+          "PR.DS-11"
+        ]
+      },
+      "bron": "Eigen baseline — [Baseline] - WIN - D - Microsoft OneDrive met een tweede tenant-id in Allow syncing OneDrive accounts for only specific organizations (AllowTenantList).",
+      "note": "Zet hem in plaats van [Baseline] - WIN - D - Microsoft OneDrive, niet ernaast: dezelfde instelling met een andere lijst is een Conflict. Leg eerst in CIPP per tenant %PartnerTenantId% vast; zonder die variabele komt de letterlijke tekst in de tenant. %OrganizationId% vult CIPP zelf in.",
+      "herkomst": "eigen",
+      "fase": 5,
+      "faseWaarom": "Alternatief voor [Baseline] - WIN - D - Microsoft OneDrive, voor een organisatie die met één andere tenant bestanden synchroniseert.",
+      "metadataOnly": true
+    },
+    {
       "source": "WINDOWS/IntuneManagement/SettingsCatalog/Win - OIB - SC - Microsoft Store - D - Configuration - v3.8.json",
       "oibId": "D239DFC3-E20A-48C9-A906-09C0AF624CB7",
       "target": "Baseline_WIN_D_Microsoft_Store",
