@@ -18,7 +18,7 @@ This is the summary; the details are in the [main README](../README.en.md) and p
 
 | Platform | Settings Catalog | ADMX | Device config | Compliance | App Protection | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| [Windows](../IntuneTemplate/WIN/README.en.md) | 135 | 1 | 11 | 11 | – | **158** |
+| [Windows](../IntuneTemplate/WIN/README.en.md) | 134 | 1 | 12 | 11 | – | **158** |
 | [macOS](../IntuneTemplate/MAC/README.en.md) | 30 | – | 3 | 4 | – | **37** |
 | [iOS/iPadOS](../IntuneTemplate/IOS/README.en.md) | 8 | – | 2 | 3 | 1 | **14** |
 | [Android](../IntuneTemplate/AND/README.en.md) | 3 | – | 2 | 8 | 1 | **14** |

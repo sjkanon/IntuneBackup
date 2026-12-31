@@ -1,0 +1,55 @@
+{
+    "@odata.type": "#microsoft.graph.windows10CustomConfiguration",
+    "roleScopeTagIds": [
+        "0"
+    ],
+    "description": "Windows Hello for Business for shared devices that several users sign in to. Same requirements as the regular device policy, but without setup immediately after sign-in: on a shared device every user would otherwise be guided through PIN setup at their first sign-in. Baseline assignment: none — an alternative that is not deployed. Source: OpenIntuneBaseline Windows v3.8 — ES - Windows Hello for Business - D - WHfB Configuration, as OMA-URI and supplemented with DisablePostLogonProvisioning.",
+    "displayName": "[Baseline] - WIN - D - Windows Hello for Business Multi User",
+    "omaSettings": [
+        {
+            "@odata.type": "#microsoft.graph.omaSettingBoolean",
+            "displayName": "Do not start setup after sign-in",
+            "description": null,
+            "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/DisablePostLogonProvisioning",
+            "isEncrypted": false,
+            "value": true,
+            "isReadOnly": false
+        },
+        {
+            "@odata.type": "#microsoft.graph.omaSettingBoolean",
+            "displayName": "Use Windows Hello for Business",
+            "description": null,
+            "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/UsePassportForWork",
+            "isEncrypted": false,
+            "value": true,
+            "isReadOnly": false
+        },
+        {
+            "@odata.type": "#microsoft.graph.omaSettingBoolean",
+            "displayName": "Require a TPM",
+            "description": null,
+            "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/RequireSecurityDevice",
+            "isEncrypted": false,
+            "value": true,
+            "isReadOnly": false
+        },
+        {
+            "@odata.type": "#microsoft.graph.omaSettingInteger",
+            "displayName": "Minimum PIN length",
+            "description": null,
+            "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/PINComplexity/MinimumPINLength",
+            "isEncrypted": false,
+            "value": 6,
+            "isReadOnly": false
+        },
+        {
+            "@odata.type": "#microsoft.graph.omaSettingBoolean",
+            "displayName": "PIN recovery",
+            "description": null,
+            "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/EnablePinRecovery",
+            "isEncrypted": false,
+            "value": true,
+            "isReadOnly": false
+        }
+    ]
+}

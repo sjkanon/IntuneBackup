@@ -9,11 +9,11 @@ in `export/` en `BaselineTemplate/` staat is hieruit afgeleid en wordt gegeneree
 
 | Platform | Settings Catalog | ADMX | Device config | Compliance | App Protection | Totaal |
 |---|---:|---:|---:|---:|---:|---:|
-| [Windows](WIN/README.md) | 135 | 1 | 11 | 11 | – | **158** |
+| [Windows](WIN/README.md) | 134 | 1 | 12 | 11 | – | **158** |
 | [macOS](MAC/README.md) | 30 | – | 3 | 4 | – | **37** |
 | [iOS/iPadOS](IOS/README.md) | 8 | – | 2 | 3 | 1 | **14** |
 | [Android](AND/README.md) | 3 | – | 2 | 8 | 1 | **14** |
-| **Totaal** | **176** | **1** | **18** | **26** | **2** | **223** |
+| **Totaal** | **175** | **1** | **19** | **26** | **2** | **223** |
 
 ## Indeling
 

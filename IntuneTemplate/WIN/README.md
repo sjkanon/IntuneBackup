@@ -8,8 +8,8 @@ Alle policies heten `[Baseline] - WIN - <D|U> - <Item>`; de tabellen hieronder l
 
 | Map | Aantal |
 |---|---:|
-| `SettingsCatalog/` | 135 |
-| `DeviceConfigurations/` | 11 |
+| `SettingsCatalog/` | 134 |
+| `DeviceConfigurations/` | 12 |
 | `AdministrativeTemplates/` | 1 |
 | `CompliancePolicies/` | 11 |
 
@@ -147,7 +147,7 @@ Toewijzen aan apparaatgroepen.
 | [**Windows Firewall**](SettingsCatalog/Baseline_WIN_D_Windows_Firewall.md) | Zet de Windows Firewall aan voor het domein-, privé- en openbare profiel en legt het standaardgedrag voor in- en uitgaand verkeer vast. | Settings Catalog | 35 | All Devices |
 | [**Windows Hello Cloud Kerberos Trust**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Cloud_Kerberos_Trust.md) | Laat Windows Hello werken tegen een on-prem Active Directory zonder certificaten, via een Kerberos-ticket uit Entra ID. | Settings Catalog | 2 | All Devices |
 | [**Windows Hello for Business Disabled**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Disabled.md) | Zet Windows Hello for Business uit op gedeelde apparaten: geen PIN of biometrie per gebruiker per toestel. Gebruikers melden zich aan met een FIDO2-beveiligingssleutel of via web sign-in. | Settings Catalog | 1 | — |
-| [**Windows Hello for Business Multi User**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.md) | Windows Hello for Business voor gedeelde apparaten waar meerdere gebruikers op inloggen. Zelfde eisen als de gewone apparaatpolicy, maar zonder inrichting direct na het aanmelden: op een gedeeld apparaat zou elke gebruiker anders bij de eerste aanmelding door de PIN-inrichting worden geleid. | Settings Catalog | 5 | — |
+| [**Windows Hello for Business Multi User**](DeviceConfigurations/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.md) | Windows Hello for Business voor gedeelde apparaten waar meerdere gebruikers op inloggen. Zelfde eisen als de gewone apparaatpolicy, maar zonder inrichting direct na het aanmelden: op een gedeeld apparaat zou elke gebruiker anders bij de eerste aanmelding door de PIN-inrichting worden geleid. | Device config | — | — |
 | [**Windows Hello for Business**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business.md) | Laat gebruikers aanmelden met een PIN of biometrie in plaats van een wachtwoord. Vereist een TPM, een PIN van minimaal zes tekens en anti-spoofing bij gezichtsherkenning. | Settings Catalog | 6 | — |
 | [**Windows Hello Passkey PIN Complexity Alphanumeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Alphanumeric.md) | Eist een alfanumerieke PIN voor de Windows Hello for Business-passkey: minstens een cijfer, een kleine letter, een hoofdletter en een leesteken. | Settings Catalog | 4 | — |
 | [**Windows Hello Passkey PIN Complexity Numeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Numeric.md) | Legt de numerieke PIN voor de Windows Hello for Business-passkey expliciet vast: cijfers vereist, letters en leestekens geblokkeerd. | Settings Catalog | 4 | — |

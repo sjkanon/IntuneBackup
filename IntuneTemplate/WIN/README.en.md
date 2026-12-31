@@ -8,8 +8,8 @@ All policies are named `[Baseline] - WIN - <D|U> - <Item>`; the tables below sho
 
 | Folder | Count |
 |---|---:|
-| `SettingsCatalog/` | 135 |
-| `DeviceConfigurations/` | 11 |
+| `SettingsCatalog/` | 134 |
+| `DeviceConfigurations/` | 12 |
 | `AdministrativeTemplates/` | 1 |
 | `CompliancePolicies/` | 11 |
 
@@ -147,7 +147,7 @@ Assign to device groups.
 | [**Windows Firewall**](SettingsCatalog/Baseline_WIN_D_Windows_Firewall.en.md) | Turns on Windows Firewall for the domain, private and public profiles and defines the default behaviour for inbound and outbound traffic. | Settings Catalog | 35 | All Devices |
 | [**Windows Hello Cloud Kerberos Trust**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Cloud_Kerberos_Trust.en.md) | Lets Windows Hello work against an on-prem Active Directory without certificates, via a Kerberos ticket from Entra ID. | Settings Catalog | 2 | All Devices |
 | [**Windows Hello for Business Disabled**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Disabled.en.md) | Turns Windows Hello for Business off on shared devices: no PIN or biometrics per user per device. Users sign in with a FIDO2 security key or through web sign-in. | Settings Catalog | 1 | — |
-| [**Windows Hello for Business Multi User**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.en.md) | Windows Hello for Business for shared devices that several users sign in to. Same requirements as the regular device policy, but without setup immediately after sign-in: on a shared device every user would otherwise be guided through PIN setup at their first sign-in. | Settings Catalog | 5 | — |
+| [**Windows Hello for Business Multi User**](DeviceConfigurations/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.en.md) | Windows Hello for Business for shared devices that several users sign in to. Same requirements as the regular device policy, but without setup immediately after sign-in: on a shared device every user would otherwise be guided through PIN setup at their first sign-in. | Device config | — | — |
 | [**Windows Hello for Business**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business.en.md) | Lets users sign in with a PIN or biometrics instead of a password. Requires a TPM, a PIN of at least six characters and anti-spoofing for facial recognition. | Settings Catalog | 6 | — |
 | [**Windows Hello Passkey PIN Complexity Alphanumeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Alphanumeric.en.md) | Requires an alphanumeric PIN for the Windows Hello for Business passkey: at least one digit, one lowercase letter, one uppercase letter and one special character. | Settings Catalog | 4 | — |
 | [**Windows Hello Passkey PIN Complexity Numeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Numeric.en.md) | Explicitly sets the numeric PIN for the Windows Hello for Business passkey: digits required, letters and special characters blocked. | Settings Catalog | 4 | — |

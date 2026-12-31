@@ -8,8 +8,8 @@ Toutes les policies s'appellent `[Baseline] - WIN - <D|U> - <Item>` ; les tablea
 
 | Dossier | Nombre |
 |---|---:|
-| `SettingsCatalog/` | 135 |
-| `DeviceConfigurations/` | 11 |
+| `SettingsCatalog/` | 134 |
+| `DeviceConfigurations/` | 12 |
 | `AdministrativeTemplates/` | 1 |
 | `CompliancePolicies/` | 11 |
 
@@ -147,7 +147,7 @@ Affecter à des groupes d'appareils.
 | [**Windows Firewall**](SettingsCatalog/Baseline_WIN_D_Windows_Firewall.fr.md) | Active le Pare-feu Windows pour les profils domaine, privé et public et définit le comportement par défaut pour le trafic entrant et sortant. | Settings Catalog | 35 | All Devices |
 | [**Windows Hello Cloud Kerberos Trust**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Cloud_Kerberos_Trust.fr.md) | Permet à Windows Hello de fonctionner avec un Active Directory on-prem sans certificats, via un ticket Kerberos émis par Entra ID. | Settings Catalog | 2 | All Devices |
 | [**Windows Hello for Business Disabled**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Disabled.fr.md) | Désactive Windows Hello for Business sur les appareils partagés : pas de code PIN ni de biométrie par utilisateur et par appareil. Les utilisateurs se connectent avec une clé de sécurité FIDO2 ou via la connexion web. | Settings Catalog | 1 | — |
-| [**Windows Hello for Business Multi User**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.fr.md) | Windows Hello for Business pour les appareils partagés sur lesquels plusieurs utilisateurs se connectent. Mêmes exigences que la policy appareil ordinaire, mais sans configuration immédiatement après la connexion : sur un appareil partagé, chaque utilisateur serait sinon guidé dans la configuration du PIN à sa première connexion. | Settings Catalog | 5 | — |
+| [**Windows Hello for Business Multi User**](DeviceConfigurations/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.fr.md) | Windows Hello for Business pour les appareils partagés sur lesquels plusieurs utilisateurs se connectent. Mêmes exigences que la policy appareil ordinaire, mais sans configuration immédiatement après la connexion : sur un appareil partagé, chaque utilisateur serait sinon guidé dans la configuration du PIN à sa première connexion. | Device config | — | — |
 | [**Windows Hello for Business**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business.fr.md) | Permet aux utilisateurs de se connecter avec un PIN ou la biométrie au lieu d'un mot de passe. Exige un TPM, un PIN d'au moins six caractères et l'anti-usurpation pour la reconnaissance faciale. | Settings Catalog | 6 | — |
 | [**Windows Hello Passkey PIN Complexity Alphanumeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Alphanumeric.fr.md) | Exige un PIN alphanumérique pour la passkey Windows Hello for Business : au moins un chiffre, une minuscule, une majuscule et un caractère spécial. | Settings Catalog | 4 | — |
 | [**Windows Hello Passkey PIN Complexity Numeric**](SettingsCatalog/Baseline_WIN_D_Windows_Hello_Passkey_PIN_Complexity_Numeric.fr.md) | Fixe explicitement le PIN numérique pour la passkey Windows Hello for Business : chiffres exigés, lettres et caractères spéciaux bloqués. | Settings Catalog | 4 | — |
