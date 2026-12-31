@@ -36,7 +36,7 @@ assignment and the per-device status of every policy named below.
 
 ## Summary
 
-### Policies per phase — 222 Intune policies
+### Policies per phase — 223 Intune policies
 
 Only phase 1 is assigned to all devices or users and counts as enforced. The rest is
 deliberately not deployed yet; the reason per policy is in [Organisational decisions and residual risks](#organisational-decisions-and-residual-risks).
@@ -47,8 +47,8 @@ deliberately not deployed yet; the reason per policy is in [Organisational decis
 | 2 — Pilot | 31 | 9 | – | 2 | **42** |
 | 3 — Awaiting prerequisite | 8 | 3 | 8 | 10 | **29** |
 | 4 — Dedicated group | 17 | 4 | 4 | 1 | **26** |
-| 5 — Do not deploy | 14 | 2 | 1 | – | **17** |
-| **Total** | **157** | **37** | **14** | **14** | **222** |
+| 5 — Do not deploy | 15 | 2 | 1 | – | **18** |
+| **Total** | **158** | **37** | **14** | **14** | **223** |
 
 Assigned according to `_assignments.json`: 108 (should equal phase 1: 108).
 
@@ -188,8 +188,8 @@ control can be implemented with endpoint or identity policy; **Status** states w
 | [**A.8.9** Configuration management](#a89-configuration-management) | partial | ● Covered (phase 1) | 21 | 12 | This repo is the recorded configuration; reviewing changes (PR) and following up drift in the tenant remains a process. |
 | **A.8.10** Information deletion | partial | ○ No technical measure in the baseline | – | – | Retention and deletion policy; selective wipe and wipe are technical tools. |
 | [**A.8.11** Data masking](#a811-data-masking) | partial | ◐ Pilot, waiting or dedicated group only | – | 1 | Policy on when data is masked or pseudonymised — largely at application level. |
-| [**A.8.12** Data leakage prevention](#a812-data-leakage-prevention) | partial | ● Covered (phase 1) | 14 | 23 | DLP policy and classification; Purview DLP is outside this baseline, device and app restrictions contribute. |
-| [**A.8.13** Information backup](#a813-information-backup) | partial | ● Covered (phase 1) | 3 | 4 | Backup policy for M365 data and periodic restore tests; OneDrive synchronisation is not a full backup. |
+| [**A.8.12** Data leakage prevention](#a812-data-leakage-prevention) | partial | ● Covered (phase 1) | 14 | 24 | DLP policy and classification; Purview DLP is outside this baseline, device and app restrictions contribute. |
+| [**A.8.13** Information backup](#a813-information-backup) | partial | ● Covered (phase 1) | 3 | 5 | Backup policy for M365 data and periodic restore tests; OneDrive synchronisation is not a full backup. |
 | **A.8.14** Redundancy of information processing facilities | organisational | ▢ Organisational | – | – | Redundancy of services and infrastructure — outside the endpoint/identity domain. |
 | [**A.8.15** Logging](#a815-logging) | partial | ● Covered (phase 1) | 6 | 2 | Centrally collect, protect, retain and analyse log files (SIEM/Defender XDR); the baseline only governs what the device logs. |
 | [**A.8.16** Monitoring activities](#a816-monitoring-activities) | partial | ● Covered (phase 1) | 4 | 8 | 24/7 or office-hours follow-up of alerts, with escalation criteria. |
@@ -666,6 +666,7 @@ All policies per control, with their phase. Phase 5 is an alternative that is no
 - [`WIN - D - Shared PC Domain and Guest`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Shared_PC_Domain_Guest.en.md) (phase 4)
 - [`IOS - D - Apple Intelligence Permitted`](../IntuneTemplate/IOS/SettingsCatalog/Baseline_IOS_D_Apple_Intelligence_Permitted.en.md) (phase 5)
 - [`MAC - D - External Storage Read Only`](../IntuneTemplate/MAC/SettingsCatalog/Baseline_MAC_D_External_Storage_Read_Only.en.md) (phase 5)
+- [`WIN - D - Microsoft OneDrive Partner Tenant`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.en.md) (phase 5)
 
 #### A.8.13 Information backup
 
@@ -676,6 +677,7 @@ All policies per control, with their phase. Phase 5 is an alternative that is no
 - [`WIN - D - Shared Devices SharePoint Team Sites 2 Libraries`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_SharePoint_Team_Sites_2_Libraries.en.md) (phase 3)
 - [`WIN - D - Shared Devices SharePoint Team Sites 3 Libraries`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_SharePoint_Team_Sites_3_Libraries.en.md) (phase 3)
 - [`WIN - D - Shared Devices OneDrive`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_OneDrive.en.md) (phase 4)
+- [`WIN - D - Microsoft OneDrive Partner Tenant`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.en.md) (phase 5)
 
 #### A.8.15 Logging
 
@@ -911,6 +913,8 @@ of the technical part, not a replacement for that assessment.
 - [`WIN - D - Shared Devices SharePoint Team Sites 3 Libraries`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_SharePoint_Team_Sites_3_Libraries.en.md) (phase 3)
 - [`WIN - D - Wifi Guest`](../IntuneTemplate/WIN/DeviceConfigurations/Baseline_WIN_D_Wifi_Guest.en.md) (phase 3)
 - [`WIN - D - Shared Devices OneDrive`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Shared_Devices_OneDrive.en.md) (phase 4)
+
+**Alternative, not deployed (1)**: `WIN - D - Microsoft OneDrive Partner Tenant`
 
 **Evidence route.** Intune reporting: the assignment and the per-device status of the policies above.
 
@@ -1433,7 +1437,7 @@ Benchmark references (CIS Microsoft Windows 11, Apple macOS, iOS, Android) are i
 | Safeguard | IG | Kind | Status | Policies |
 |---|---|---|---|---|
 | **11.1** Establish and Maintain a Data Recovery Process | IG1 | organisational | ▢ Organisational | — |
-| **11.2** Perform Automated Backups | IG1 | technical | ● Covered (phase 1) | `MAC - U - Microsoft OneDrive KFM`, `WIN - D - Microsoft OneDrive`, `WIN - D - Settings Sync`, `WIN - D - Shared Devices SharePoint Team Sites`, `WIN - D - Shared Devices SharePoint Team Sites 2 Libraries`, `WIN - D - Shared Devices SharePoint Team Sites 3 Libraries` and 1 more |
+| **11.2** Perform Automated Backups | IG1 | technical | ● Covered (phase 1) | `MAC - U - Microsoft OneDrive KFM`, `WIN - D - Microsoft OneDrive`, `WIN - D - Settings Sync`, `WIN - D - Shared Devices SharePoint Team Sites`, `WIN - D - Shared Devices SharePoint Team Sites 2 Libraries`, `WIN - D - Shared Devices SharePoint Team Sites 3 Libraries` and 2 more |
 | **11.3** Protect Recovery Data | IG1 | technical | ○ No technical measure in the baseline | — |
 | **11.4** Establish and Maintain an Isolated Instance of Recovery Data | IG1 | technical | ○ No technical measure in the baseline | — |
 | **11.5** Test Data Recovery | IG2 | technical | ○ No technical measure in the baseline | — |
@@ -1557,7 +1561,7 @@ is organisational by definition: no policy implements it, this baseline is at mo
 | **PR.DS-01** | The confidentiality, integrity, and availability of data-at-rest are protected | ● Covered (phase 1) | `AND - U - App Protection`, `IOS - U - App Protection`, `MAC - U - Compliance Device Security`, `WIN - D - BitLocker`, `WIN - D - Windows AI Restricted`, `WIN - U - Compliance BitLocker` and 17 more |
 | **PR.DS-02** | The confidentiality, integrity, and availability of data-in-transit are protected | ● Covered (phase 1) | `MAC - D - Restrictions`, `MAC - U - Microsoft Edge Profiles and Sync`, `WIN - D - AI Tooling`, `WIN - D - AVD Remote Desktop and RPC`, `WIN - D - AVD Start and Search`, `WIN - D - Data Minimisation` and 18 more |
 | **PR.DS-10** | The confidentiality, integrity, and availability of data-in-use are protected | ● Covered (phase 1) | `AND - U - App Protection`, `AND - U - Corporate AI Restricted`, `AND - U - Corporate Data Protection`, `AND - U - Work Profile Restrictions` |
-| **PR.DS-11** | Backups of data are created, protected, maintained, and tested | ● Covered (phase 1) | `MAC - U - Microsoft OneDrive KFM`, `WIN - D - Microsoft OneDrive`, `WIN - D - Settings Sync`, `WIN - D - Shared Devices SharePoint Team Sites`, `WIN - D - Shared Devices SharePoint Team Sites 2 Libraries`, `WIN - D - Shared Devices SharePoint Team Sites 3 Libraries` and 1 more |
+| **PR.DS-11** | Backups of data are created, protected, maintained, and tested | ● Covered (phase 1) | `MAC - U - Microsoft OneDrive KFM`, `WIN - D - Microsoft OneDrive`, `WIN - D - Settings Sync`, `WIN - D - Shared Devices SharePoint Team Sites`, `WIN - D - Shared Devices SharePoint Team Sites 2 Libraries`, `WIN - D - Shared Devices SharePoint Team Sites 3 Libraries` and 2 more |
 | **PR.PS-01** | Configuration management practices are established and applied | ● Covered (phase 1) | `MAC - D - Accounts and Login`, `MAC - D - Microsoft Edge Security`, `MAC - D - Microsoft Office`, `MAC - D - Microsoft OneDrive`, `MAC - D - Restrictions`, `WIN - D - AVD Defender FSLogix Exclusions` and 61 more |
 | **PR.PS-02** | Software is maintained, replaced, and removed commensurate with risk | ● Covered (phase 1) | `MAC - D - Microsoft AutoUpdate`, `MAC - U - Microsoft Edge Updates`, `WIN - D - Automatic Restart Sign-On`, `WIN - D - Defender Update Ring 3 Production`, `WIN - D - Google Chrome Updates`, `WIN - D - Microsoft Edge Updates` and 18 more |
 | **PR.PS-03** | Hardware is maintained, replaced, and removed commensurate with risk | ○ No technical measure in the baseline | — |
@@ -1606,7 +1610,7 @@ What needs a management decision before the baseline is complete. Every row come
 in the manifest; a decision here is a change of the phase in a PR, so that the decision and the
 deployment can be found in one place.
 
-### A. Choose a variant — phase 5, do not deploy (17)
+### A. Choose a variant — phase 5, do not deploy (18)
 
 Alternatives to a policy that is deployed, or organisational decisions without a technically correct answer. Assigning two
 variants at the same time produces a Conflict in Intune, after which neither is applied.
@@ -1621,6 +1625,7 @@ variants at the same time produces a Conflict in Intune, after which neither is 
 | [`WIN - D - Microsoft Edge DNS over HTTPS Secure`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Microsoft_Edge_DNS_over_HTTPS_Secure.en.md) | Alternative to the Automatic variant, only for an organisation with its own or contracted DoH resolver (for example a DNS filtering service) that can resolve internal names. Requires a tenant-specific resolver URL. Related: `WIN - D - Microsoft Edge DNS over HTTPS Automatic`. | A.8.20, A.8.24 |
 | [`WIN - D - Microsoft Edge Search Engine`](../IntuneTemplate/WIN/AdministrativeTemplates/Baseline_WIN_D_Microsoft_Edge_Search_Engine.en.md) | An organisational decision, not a security setting: which search engine is the default does not belong in a generic baseline. Only assign it if the organisation has decided so. | A.8.9 |
 | [`WIN - D - Microsoft Office Shared Computer Activation`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Shared_Computer_Activation.en.md) | Shared devices do not get Office by default: users work in Edge, with Office on the web. Only assign it to SG-D-UEM-WIN-Shared for a customer that installs Microsoft 365 Apps there anyway. Related: `WIN - D - Shared PC`, `WIN - D - Shared PC Domain and Guest`. | A.5.32, A.8.19 |
+| [`WIN - D - Microsoft OneDrive Partner Tenant`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.en.md) | Alternative to [Baseline] - WIN - D - Microsoft OneDrive, for an organisation that syncs files with one other tenant. Related: `WIN - D - Microsoft OneDrive`. | A.8.12, A.8.13 |
 | [`WIN - D - Windows AI Features Permitted`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Windows_AI_Features_Permitted.en.md) | Alternative to the Restricted variant, for an organisation that permits generative AI in the workplace. Assign one of them, never both. Related: `WIN - D - Windows AI Features Restricted`, `WIN - D - Windows AI Restricted`, `WIN - U - AI Usage Control Restricted`. | A.5.10, A.5.34, A.8.1 |
 | [`WIN - D - Windows AI Permitted`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Windows_AI_Permitted.en.md) | Alternative to the Restricted variant, for an organisation that permits Recall and Click To Do. Assign one of them, never both. Related: `WIN - D - Windows AI Restricted`. | A.5.10, A.5.34, A.8.1 |
 | [`WIN - D - Windows Hello for Business Multi User`](../IntuneTemplate/WIN/SettingsCatalog/Baseline_WIN_D_Windows_Hello_for_Business_Multi_User.en.md) | Alternative to [Baseline] - WIN - D - Windows Hello for Business Disabled, for an organisation that does want Windows Hello for Business on shared devices. Both on the same device is a Conflict. Related: `WIN - D - Windows Hello for Business`, `WIN - D - Windows Hello for Business Disabled`. | A.5.17, A.8.5 |
@@ -1983,7 +1988,7 @@ outcome. The *NIS2* column lists the points that the policies for this control t
 
 | | Count |
 |---|---:|
-| Intune policies with controls | 222 of 222 |
+| Intune policies with controls | 223 of 223 |
 | Labels outside the vocabulary | 0 |
 | Labels with a deviating spelling (still counted) | 0 |
 
