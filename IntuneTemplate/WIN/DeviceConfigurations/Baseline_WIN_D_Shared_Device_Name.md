@@ -27,7 +27,7 @@ Geeft gedeelde Windows-apparaten een herkenbare naam: de klantafkorting, SHR en 
 
 Wat dit per norm betekent en wat er organisatorisch naast nodig is: [COMPLIANCE.md](../../../docs/COMPLIANCE.md).
 
-## Eigenschappen — 7
+## Eigenschappen — 6
 
 Een klassieke device configuration heeft geen settingDefinitionId's maar vaste eigenschappen.
 
@@ -39,7 +39,6 @@ Een klassieke device configuration heeft geen settingDefinitionId's maar vaste e
 | `omaSettings[0].omaUri` | ./Device/Vendor/MSFT/Accounts/Domain/ComputerName |
 | `omaSettings[0].isEncrypted` | false |
 | `omaSettings[0].value` | %CustomerShort%-SHR-%SERIAL% |
-| `omaSettings[0].isReadOnly` | false |
 
 ---
 

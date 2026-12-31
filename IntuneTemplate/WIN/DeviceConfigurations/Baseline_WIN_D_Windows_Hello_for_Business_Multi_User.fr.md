@@ -39,7 +39,7 @@ Ces stratégies Conditional Access du dépôt CA-Policies s'appuient sur cette p
 | 2126 - GRANT - Phishing Resistant MFA for Passkey Campaign | report-only | Configure Windows Hello for Business : sous Windows, la manière habituelle de satisfaire à une MFA résistante au phishing. Sans WHfB, il ne reste qu'une passkey séparée ou une clé de sécurité. |
 | 2155 - GRANT - Virtual Desktop Phishing Resistant MFA | report-only | Configure Windows Hello for Business : sous Windows, la manière habituelle de satisfaire à une MFA résistante au phishing. Sans WHfB, il ne reste qu'une passkey séparée ou une clé de sécurité. |
 
-## Propriétés — 35
+## Propriétés — 31
 
 Une configuration d'appareil classique n'a pas de settingDefinitionId mais des propriétés fixes.
 
@@ -51,21 +51,18 @@ Une configuration d'appareil classique n'a pas de settingDefinitionId mais des p
 | `omaSettings[0].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/DisablePostLogonProvisioning |
 | `omaSettings[0].isEncrypted` | false |
 | `omaSettings[0].value` | true |
-| `omaSettings[0].isReadOnly` | false |
 | `omaSettings[1].@odata.type` | #microsoft.graph.omaSettingBoolean |
 | `omaSettings[1].displayName` | Use Windows Hello for Business |
 | `omaSettings[1].description` | — |
 | `omaSettings[1].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/UsePassportForWork |
 | `omaSettings[1].isEncrypted` | false |
 | `omaSettings[1].value` | true |
-| `omaSettings[1].isReadOnly` | false |
 | `omaSettings[2].@odata.type` | #microsoft.graph.omaSettingBoolean |
 | `omaSettings[2].displayName` | Require a TPM |
 | `omaSettings[2].description` | — |
 | `omaSettings[2].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/RequireSecurityDevice |
 | `omaSettings[2].isEncrypted` | false |
 | `omaSettings[2].value` | true |
-| `omaSettings[2].isReadOnly` | false |
 | `omaSettings[3].@odata.type` | #microsoft.graph.omaSettingInteger |
 | `omaSettings[3].displayName` | Minimum PIN length |
 | `omaSettings[3].description` | — |
@@ -79,7 +76,6 @@ Une configuration d'appareil classique n'a pas de settingDefinitionId mais des p
 | `omaSettings[4].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/EnablePinRecovery |
 | `omaSettings[4].isEncrypted` | false |
 | `omaSettings[4].value` | true |
-| `omaSettings[4].isReadOnly` | false |
 
 ---
 

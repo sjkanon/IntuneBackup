@@ -12,8 +12,7 @@
             "description": null,
             "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/DisablePostLogonProvisioning",
             "isEncrypted": false,
-            "value": true,
-            "isReadOnly": false
+            "value": true
         },
         {
             "@odata.type": "#microsoft.graph.omaSettingBoolean",
@@ -21,8 +20,7 @@
             "description": null,
             "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/UsePassportForWork",
             "isEncrypted": false,
-            "value": true,
-            "isReadOnly": false
+            "value": true
         },
         {
             "@odata.type": "#microsoft.graph.omaSettingBoolean",
@@ -30,8 +28,7 @@
             "description": null,
             "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/RequireSecurityDevice",
             "isEncrypted": false,
-            "value": true,
-            "isReadOnly": false
+            "value": true
         },
         {
             "@odata.type": "#microsoft.graph.omaSettingInteger",
@@ -48,8 +45,7 @@
             "description": null,
             "omaUri": "./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/EnablePinRecovery",
             "isEncrypted": false,
-            "value": true,
-            "isReadOnly": false
+            "value": true
         }
     ]
 }
