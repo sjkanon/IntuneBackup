@@ -27,7 +27,7 @@ Donne aux appareils Windows partagés un nom reconnaissable : l'abréviation du 
 
 Ce que cela signifie pour chaque norme et ce qui reste nécessaire sur le plan organisationnel : [COMPLIANCE.fr.md](../../../docs/COMPLIANCE.fr.md).
 
-## Propriétés — 7
+## Propriétés — 6
 
 Une configuration d'appareil classique n'a pas de settingDefinitionId mais des propriétés fixes.
 
@@ -39,7 +39,6 @@ Une configuration d'appareil classique n'a pas de settingDefinitionId mais des p
 | `omaSettings[0].omaUri` | ./Device/Vendor/MSFT/Accounts/Domain/ComputerName |
 | `omaSettings[0].isEncrypted` | false |
 | `omaSettings[0].value` | %CustomerShort%-SHR-%SERIAL% |
-| `omaSettings[0].isReadOnly` | false |
 
 ---
 

@@ -12,8 +12,7 @@
             "description": "%CustomerShort% is a CIPP custom variable (max. 3 letters); %SERIAL% is expanded by Windows and cut from the front to keep the name at 15 characters.",
             "omaUri": "./Device/Vendor/MSFT/Accounts/Domain/ComputerName",
             "isEncrypted": false,
-            "value": "%CustomerShort%-SHR-%SERIAL%",
-            "isReadOnly": false
+            "value": "%CustomerShort%-SHR-%SERIAL%"
         }
     ]
 }
