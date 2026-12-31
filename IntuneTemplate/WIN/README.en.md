@@ -2,13 +2,13 @@
 
 [Nederlands](README.md) · **English** · [Français](README.fr.md)
 
-# Windows — 157 policies
+# Windows — 158 policies
 
 All policies are named `[Baseline] - WIN - <D|U> - <Item>`; the tables below show the `<Item>` part.
 
 | Folder | Count |
 |---|---:|
-| `SettingsCatalog/` | 134 |
+| `SettingsCatalog/` | 135 |
 | `DeviceConfigurations/` | 11 |
 | `AdministrativeTemplates/` | 1 |
 | `CompliancePolicies/` | 11 |
@@ -32,7 +32,7 @@ Not a CIPP policy type, so not in the tables below and not in a CIPP package. Ho
 | [`Remediations/event-log-sizes/`](Remediations/event-log-sizes/README.en.md) | Event log sizes for PowerShell, Defender and Code Integrity |
 | [`Remediations/firefox-policies/`](Remediations/firefox-policies/README.en.md) | Firefox policies |
 
-## Device-scoped (D) — 123
+## Device-scoped (D) — 124
 
 Assign to device groups.
 
@@ -100,6 +100,7 @@ Assign to device groups.
 | [**Microsoft Office Security**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Security.en.md) | Office macro security: blocks macros in files from the internet, restricts ActiveX and old file formats. The centrepiece of this baseline against phishing via attachments. | Settings Catalog | 209 | All Devices |
 | [**Microsoft Office Shared Computer Activation**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Shared_Computer_Activation.en.md) | Lets Microsoft 365 Apps on shared devices activate per signed-in user instead of once per device, so that everyone uses Office with their own licence and the device does not count towards one user's installation limit. | Settings Catalog | 1 | — |
 | [**Microsoft Office Updates**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Updates.en.md) | Which update channel Office is on and how quickly updates are installed. | Settings Catalog | 6 | All Devices |
+| [**Microsoft OneDrive Partner Tenant**](SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.en.md) | Same settings as [Baseline] - WIN - D - Microsoft OneDrive, but OneDrive may also sync with one partner tenant, for example a sister company with its own Microsoft 365. | Settings Catalog | 19 | — |
 | [**Microsoft OneDrive**](SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive.en.md) | Automatically signs the OneDrive client in with the work account and moves Desktop, Documents and Pictures to OneDrive, so that nothing is stored only locally. | Settings Catalog | 19 | All Devices |
 | [**Microsoft Store**](SettingsCatalog/Baseline_WIN_D_Microsoft_Store.en.md) | Restricts the Microsoft Store, so that users cannot install arbitrary apps. | Settings Catalog | 7 | All Devices |
 | [**Network Authentication Hardening**](SettingsCatalog/Baseline_WIN_D_Network_Authentication_Hardening.en.md) | Makes network authentication less susceptible to abuse: the system account uses the computer identity for NTLM, PKU2U with online identities is closed, LDAP traffic requests signing, the Kerberos client supports armoring and NetBIOS names are no longer resolved via broadcast. | Settings Catalog | 6 | — |

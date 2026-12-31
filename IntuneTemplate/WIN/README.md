@@ -2,13 +2,13 @@
 
 **Nederlands** · [English](README.en.md) · [Français](README.fr.md)
 
-# Windows — 157 policies
+# Windows — 158 policies
 
 Alle policies heten `[Baseline] - WIN - <D|U> - <Item>`; de tabellen hieronder laten het `<Item>`-deel zien.
 
 | Map | Aantal |
 |---|---:|
-| `SettingsCatalog/` | 134 |
+| `SettingsCatalog/` | 135 |
 | `DeviceConfigurations/` | 11 |
 | `AdministrativeTemplates/` | 1 |
 | `CompliancePolicies/` | 11 |
@@ -32,7 +32,7 @@ Geen CIPP-policytype, dus niet in de tabellen hieronder en niet in een CIPP-pakk
 | [`Remediations/event-log-sizes/`](Remediations/event-log-sizes/README.md) | Logboekgroottes voor PowerShell, Defender en Code Integrity |
 | [`Remediations/firefox-policies/`](Remediations/firefox-policies/README.md) | Firefox-policies |
 
-## Device-scoped (D) — 123
+## Device-scoped (D) — 124
 
 Toewijzen aan apparaatgroepen.
 
@@ -100,6 +100,7 @@ Toewijzen aan apparaatgroepen.
 | [**Microsoft Office Security**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Security.md) | De macrobeveiliging van Office: blokkeert macro's in bestanden uit internet, beperkt ActiveX en oude bestandsformaten. Het zwaartepunt van deze baseline voor phishing via bijlagen. | Settings Catalog | 209 | All Devices |
 | [**Microsoft Office Shared Computer Activation**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Shared_Computer_Activation.md) | Laat Microsoft 365 Apps op gedeelde apparaten per aangemelde gebruiker activeren in plaats van één keer per toestel, zodat iedereen Office met de eigen licentie gebruikt en het toestel niet meetelt voor de installatielimiet van één gebruiker. | Settings Catalog | 1 | — |
 | [**Microsoft Office Updates**](SettingsCatalog/Baseline_WIN_D_Microsoft_Office_Updates.md) | Op welk updatekanaal Office zit en hoe snel updates worden geïnstalleerd. | Settings Catalog | 6 | All Devices |
+| [**Microsoft OneDrive Partner Tenant**](SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.md) | Zelfde instellingen als [Baseline] - WIN - D - Microsoft OneDrive, maar OneDrive mag ook synchroniseren met één partnertenant, bijvoorbeeld een zusterbedrijf met een eigen Microsoft 365. | Settings Catalog | 19 | — |
 | [**Microsoft OneDrive**](SettingsCatalog/Baseline_WIN_D_Microsoft_OneDrive.md) | Meldt de OneDrive-client automatisch aan met het werkaccount en verplaatst Bureaublad, Documenten en Afbeeldingen naar OneDrive, zodat er niets alleen lokaal staat. | Settings Catalog | 19 | All Devices |
 | [**Microsoft Store**](SettingsCatalog/Baseline_WIN_D_Microsoft_Store.md) | Beperkt de Microsoft Store, zodat gebruikers geen willekeurige apps kunnen installeren. | Settings Catalog | 7 | All Devices |
 | [**Network Authentication Hardening**](SettingsCatalog/Baseline_WIN_D_Network_Authentication_Hardening.md) | Maakt netwerkauthenticatie minder vatbaar voor misbruik: het systeemaccount gebruikt de computeridentiteit voor NTLM, PKU2U met online identiteiten gaat dicht, LDAP-verkeer vraagt ondertekening, de Kerberos-client ondersteunt armoring en NetBIOS-namen worden niet meer via broadcast opgelost. | Settings Catalog | 6 | — |
