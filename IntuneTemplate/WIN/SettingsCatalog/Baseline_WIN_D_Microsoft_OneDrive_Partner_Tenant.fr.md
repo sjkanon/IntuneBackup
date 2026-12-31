@@ -15,7 +15,7 @@ Mêmes paramètres que [Baseline] - WIN - D - Microsoft OneDrive, mais OneDrive 
 | Source | Baseline propre — [Baseline] - WIN - D - Microsoft OneDrive avec un second ID de tenant dans Allow syncing OneDrive accounts for only specific organizations (AllowTenantList). |
 | Fichier | [`Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.json`](Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.json) |
 
-> À utiliser à la place de [Baseline] - WIN - D - Microsoft OneDrive, pas à côté : le même paramètre avec une autre liste est un Conflict. Définissez d'abord %PartnerTenantId% par tenant dans CIPP ; sans cette variable, le texte littéral arrive dans le tenant. CIPP remplit lui-même %OrganizationId%.
+> À utiliser à la place de [Baseline] - WIN - D - Microsoft OneDrive, pas à côté : le même paramètre avec une autre liste est un Conflict. Définissez d'abord %OneDriveExtraTenantId% par tenant dans CIPP ; sans cette variable, le texte littéral arrive dans le tenant. CIPP remplit lui-même %OrganizationId%.
 
 ## Normes
 
@@ -36,7 +36,7 @@ paramètre parent a la valeur indiquée.
 | Paramètre | Valeur |
 |---|---|
 | `device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist` | 1 |
-| &nbsp;&nbsp;&nbsp;&nbsp;`device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist_allowtenantlistbox` | %OrganizationId%, %PartnerTenantId% |
+| &nbsp;&nbsp;&nbsp;&nbsp;`device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist_allowtenantlistbox` | %OrganizationId%, %OneDriveExtraTenantId% |
 | `device_vendor_msft_policy_config_onedrivengscv6~policy~onedrivengsc_enablefeedbackandsupport` | 0 |
 | `device_vendor_msft_policy_config_onedrivengscv3~policy~onedrivengsc_enableautomaticuploadbandwidthmanagement` | 1 |
 | `device_vendor_msft_policy_config_onedrivengscv6~policy~onedrivengsc_enablesyncadminreports` | 1 |
