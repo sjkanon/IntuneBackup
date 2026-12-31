@@ -3611,7 +3611,7 @@
         ]
       },
       "bron": "Eigen baseline — [Baseline] - WIN - D - Microsoft OneDrive met een tweede tenant-id in Allow syncing OneDrive accounts for only specific organizations (AllowTenantList).",
-      "note": "Zet hem in plaats van [Baseline] - WIN - D - Microsoft OneDrive, niet ernaast: dezelfde instelling met een andere lijst is een Conflict. Leg eerst in CIPP per tenant %PartnerTenantId% vast; zonder die variabele komt de letterlijke tekst in de tenant. %OrganizationId% vult CIPP zelf in.",
+      "note": "Zet hem in plaats van [Baseline] - WIN - D - Microsoft OneDrive, niet ernaast: dezelfde instelling met een andere lijst is een Conflict. Leg eerst in CIPP per tenant %OneDriveExtraTenantId% vast; zonder die variabele komt de letterlijke tekst in de tenant. %OrganizationId% vult CIPP zelf in.",
       "herkomst": "eigen",
       "fase": 5,
       "faseWaarom": "Alternatief voor [Baseline] - WIN - D - Microsoft OneDrive, voor een organisatie die met één andere tenant bestanden synchroniseert.",

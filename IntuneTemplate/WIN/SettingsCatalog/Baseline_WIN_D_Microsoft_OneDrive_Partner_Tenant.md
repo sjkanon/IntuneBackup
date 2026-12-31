@@ -15,7 +15,7 @@ Zelfde instellingen als [Baseline] - WIN - D - Microsoft OneDrive, maar OneDrive
 | Bron | Eigen baseline — [Baseline] - WIN - D - Microsoft OneDrive met een tweede tenant-id in Allow syncing OneDrive accounts for only specific organizations (AllowTenantList). |
 | Bestand | [`Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.json`](Baseline_WIN_D_Microsoft_OneDrive_Partner_Tenant.json) |
 
-> Zet hem in plaats van [Baseline] - WIN - D - Microsoft OneDrive, niet ernaast: dezelfde instelling met een andere lijst is een Conflict. Leg eerst in CIPP per tenant %PartnerTenantId% vast; zonder die variabele komt de letterlijke tekst in de tenant. %OrganizationId% vult CIPP zelf in.
+> Zet hem in plaats van [Baseline] - WIN - D - Microsoft OneDrive, niet ernaast: dezelfde instelling met een andere lijst is een Conflict. Leg eerst in CIPP per tenant %OneDriveExtraTenantId% vast; zonder die variabele komt de letterlijke tekst in de tenant. %OrganizationId% vult CIPP zelf in.
 
 ## Normen
 
@@ -36,7 +36,7 @@ instelling op de getoonde waarde staat.
 | Instelling | Waarde |
 |---|---|
 | `device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist` | 1 |
-| &nbsp;&nbsp;&nbsp;&nbsp;`device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist_allowtenantlistbox` | %OrganizationId%, %PartnerTenantId% |
+| &nbsp;&nbsp;&nbsp;&nbsp;`device_vendor_msft_policy_config_onedrivengscv2~policy~onedrivengsc_allowtenantlist_allowtenantlistbox` | %OrganizationId%, %OneDriveExtraTenantId% |
 | `device_vendor_msft_policy_config_onedrivengscv6~policy~onedrivengsc_enablefeedbackandsupport` | 0 |
 | `device_vendor_msft_policy_config_onedrivengscv3~policy~onedrivengsc_enableautomaticuploadbandwidthmanagement` | 1 |
 | `device_vendor_msft_policy_config_onedrivengscv6~policy~onedrivengsc_enablesyncadminreports` | 1 |
