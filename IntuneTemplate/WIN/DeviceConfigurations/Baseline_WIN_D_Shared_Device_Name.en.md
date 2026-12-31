@@ -27,7 +27,7 @@ Gives shared Windows devices a recognisable name: the customer abbreviation, SHR
 
 What this means per standard and what is needed organisationally alongside it: [COMPLIANCE.en.md](../../../docs/COMPLIANCE.en.md).
 
-## Properties — 7
+## Properties — 6
 
 A classic device configuration has no settingDefinitionIds but fixed properties.
 
@@ -39,7 +39,6 @@ A classic device configuration has no settingDefinitionIds but fixed properties.
 | `omaSettings[0].omaUri` | ./Device/Vendor/MSFT/Accounts/Domain/ComputerName |
 | `omaSettings[0].isEncrypted` | false |
 | `omaSettings[0].value` | %CustomerShort%-SHR-%SERIAL% |
-| `omaSettings[0].isReadOnly` | false |
 
 ---
 

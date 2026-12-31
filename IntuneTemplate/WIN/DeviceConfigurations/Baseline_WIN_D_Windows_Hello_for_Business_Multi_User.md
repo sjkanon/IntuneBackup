@@ -39,7 +39,7 @@ Deze Conditional Access-policies uit de CA-Policies-repo leunen op deze policy. 
 | 2126 - GRANT - Phishing Resistant MFA for Passkey Campaign | report-only | Richt Windows Hello for Business in: op Windows de gewone manier om aan phishing-resistente MFA te voldoen. Zonder WHfB blijft daar alleen een losse passkey of beveiligingssleutel over. |
 | 2155 - GRANT - Virtual Desktop Phishing Resistant MFA | report-only | Richt Windows Hello for Business in: op Windows de gewone manier om aan phishing-resistente MFA te voldoen. Zonder WHfB blijft daar alleen een losse passkey of beveiligingssleutel over. |
 
-## Eigenschappen — 35
+## Eigenschappen — 31
 
 Een klassieke device configuration heeft geen settingDefinitionId's maar vaste eigenschappen.
 
@@ -51,21 +51,18 @@ Een klassieke device configuration heeft geen settingDefinitionId's maar vaste e
 | `omaSettings[0].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/DisablePostLogonProvisioning |
 | `omaSettings[0].isEncrypted` | false |
 | `omaSettings[0].value` | true |
-| `omaSettings[0].isReadOnly` | false |
 | `omaSettings[1].@odata.type` | #microsoft.graph.omaSettingBoolean |
 | `omaSettings[1].displayName` | Use Windows Hello for Business |
 | `omaSettings[1].description` | — |
 | `omaSettings[1].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/UsePassportForWork |
 | `omaSettings[1].isEncrypted` | false |
 | `omaSettings[1].value` | true |
-| `omaSettings[1].isReadOnly` | false |
 | `omaSettings[2].@odata.type` | #microsoft.graph.omaSettingBoolean |
 | `omaSettings[2].displayName` | Require a TPM |
 | `omaSettings[2].description` | — |
 | `omaSettings[2].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/RequireSecurityDevice |
 | `omaSettings[2].isEncrypted` | false |
 | `omaSettings[2].value` | true |
-| `omaSettings[2].isReadOnly` | false |
 | `omaSettings[3].@odata.type` | #microsoft.graph.omaSettingInteger |
 | `omaSettings[3].displayName` | Minimum PIN length |
 | `omaSettings[3].description` | — |
@@ -79,7 +76,6 @@ Een klassieke device configuration heeft geen settingDefinitionId's maar vaste e
 | `omaSettings[4].omaUri` | ./Device/Vendor/MSFT/PassportForWork/%tenantid%/Policies/EnablePinRecovery |
 | `omaSettings[4].isEncrypted` | false |
 | `omaSettings[4].value` | true |
-| `omaSettings[4].isReadOnly` | false |
 
 ---
 
